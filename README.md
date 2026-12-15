@@ -54,6 +54,7 @@ A local-first study planner and motivational dashboard built for Linux to organi
 
 <details>
 <summary><b>Click to expand Detailed Use Case Descriptions (UC1 – UC3)</b></summary>
+
 #### Use Case 1: Add Course
 * **Identifier and Name:** UC1 Add Course
 * **Initiator:** Student
@@ -115,4 +116,5 @@ A local-first study planner and motivational dashboard built for Linux to organi
   * **4.a** The student submits an understanding score below 3 (`Flag Item for Review`).
     * **4.a.1** The system marks the study item status as `Needs Review` instead of `Completed` and increases its priority for future study plans.
     * **4.a.2** The system still saves the study duration to update the daily study streak.
+
 </details>
