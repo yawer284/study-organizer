@@ -130,5 +130,7 @@ A local-first study planner and motivational dashboard built for Linux to organi
 ## 6. Data Flow Diagrams
 
 ### Context Diagram
-![Context Diagram](docs/context-diagram.png)
+![Context Diagram](Docs/Context.png)
 
+### Level-0 Data Flow Diagram (DFD)
+![Level-0 DFD](Docs/)
