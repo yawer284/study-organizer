@@ -122,3 +122,7 @@ A local-first study planner and motivational dashboard built for Linux to organi
 ## 4. System Interaction (Sequence Diagram)
 
 ![Sequence Diagram](Docs/Sequence%20Diagram.png)
+
+## 5. System Structure (Class Diagram)
+
+![Class Diagram](Docs/Class%20Diagram.png)
