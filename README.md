@@ -133,4 +133,4 @@ A local-first study planner and motivational dashboard built for Linux to organi
 ![Context Diagram](Docs/Context.png)
 
 ### Level-0 Data Flow Diagram (DFD)
-![Level-0 DFD](Docs/)
+![Level-0 DFD](Docs/DFD.png)
