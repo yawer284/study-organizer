@@ -126,3 +126,9 @@ A local-first study planner and motivational dashboard built for Linux to organi
 ## 5. System Structure (Class Diagram)
 
 ![Class Diagram](Docs/Class%20Diagram.png)
+
+## 6. Data Flow Diagrams
+
+### Context Diagram
+![Context Diagram](docs/context-diagram.png)
+
