@@ -118,3 +118,7 @@ A local-first study planner and motivational dashboard built for Linux to organi
     * **4.a.2** The system still saves the study duration to update the daily study streak.
 
 </details>
+
+## 4. System Interaction (Sequence Diagram)
+
+![Sequence Diagram](Docs/Sequence%20Diagram.png)
